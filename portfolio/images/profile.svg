@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 590" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">Abstract illustrated placeholder for a personal profile photo</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10253c"/><stop offset="1" stop-color="#172b3b"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1679a4"/><stop offset="1" stop-color="#16466b"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8a47f"/><stop offset="1" stop-color="#a9684e"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9fdfff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="520" height="590" fill="url(#bg)"/><rect width="520" height="590" fill="url(#grid)"/>
+  <circle cx="425" cy="110" r="130" fill="#00c2ff" fill-opacity=".08"/><circle cx="86" cy="484" r="170" fill="#3b82f6" fill-opacity=".08"/>
+  <path d="M55 590c12-121 78-198 205-198s194 76 205 198H55Z" fill="url(#shirt)"/>
+  <path d="m188 404 72 79 73-79-20-45h-104l-21 45Z" fill="url(#skin)"/>
+  <path d="M175 145c15-75 151-101 191-5l-8 124c-8 71-45 114-98 114-59 0-91-52-99-119l14-114Z" fill="url(#skin)"/>
+  <path d="M158 200c-25-103 40-153 126-153 90 0 126 55 111 149-19-2-29-24-36-55-41 22-103 30-169 19l-16 46-16-6Z" fill="#18202b"/>
+  <path d="M178 253c-25-24-35 2-17 37 8 15 18 21 25 16m173-53c25-24 35 2 17 37-8 15-18 21-25 16" fill="url(#skin)"/>
+  <path d="M209 243c13-9 28-9 40 0m47 0c13-9 28-9 40 0" fill="none" stroke="#573c34" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="229" cy="264" rx="6" ry="8" fill="#20252a"/><ellipse cx="317" cy="264" rx="6" ry="8" fill="#20252a"/>
+  <path d="M263 268c-2 17-11 38-4 44 5 4 14 4 20 0m-44 35c17 12 38 12 55 0" fill="none" stroke="#764d40" stroke-width="5" stroke-linecap="round"/>
+  <path d="M202 394c22 24 44 39 58 39s39-15 60-39l17 22-77 76-76-76 18-22Z" fill="#e6f4fb" fill-opacity=".9"/>
+  <path d="M40 43h46M40 43v46m394-46h46m0 0v46M40 547v-46m0 46h46m394 0h-46m46 0v-46" fill="none" stroke="#00c2ff" stroke-opacity=".6" stroke-width="2"/>
+  <text x="260" y="553" fill="#c9e8f7" fill-opacity=".8" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" letter-spacing="3">YOUR PHOTO GOES HERE</text>
+</svg>
